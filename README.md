@@ -3,7 +3,6 @@
 [![Paper](https://img.shields.io/badge/Paper-26.1.2-blue)](https://papermc.io/)
 [![Java](https://img.shields.io/badge/Java-25-orange)](https://adoptium.net/)
 [![Build](https://img.shields.io/badge/build-Maven-C71A36)](https://maven.apache.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A lightweight server-side plugin for [Paper](https://papermc.io/) that gives players a configurable, **translatable** help message with a single command: `/helpme`.
 
@@ -46,14 +45,14 @@ The message is read from `config.yml`, shown only to the player who ran the comm
 
 | Requirement | Version |
 |-------------|---------|
-| Server      | [Paper](https://papermc.io/downloads/paper) 26.1.2 |
+| Server      | [Paper](https://papermc.io/downloads/paper) |
 | Java        | 25 |
 
-The plugin is compiled against Paper API `26.1.2.build.74-stable` and declares `api-version: 26.1.2`. It is Paper-only and is not tested on Spigot or Bukkit.
+The plugin is compiled against Paper API. It is Paper-only and is not tested on Spigot or Bukkit.
 
 ## Installation
 
-1. Download `HelpMe-1.0.0.jar` (from the [Releases](../../releases) page, or [build it yourself](#building-from-source)).
+1. Download `HelpMe-XXX.jar` (from the [Releases](../../releases) page, or [build it yourself](#building-from-source)).
 2. Put the jar in your server's `plugins/` folder.
 3. Start (or restart) the server.
 4. Edit `plugins/HelpMe/config.yml` to your liking, then run `/helpme reload`.
