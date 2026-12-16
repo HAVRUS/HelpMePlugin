@@ -1,6 +1,6 @@
 # HelpMe
 
-[![Paper](https://img.shields.io/badge/Paper-26.1.2-blue)](https://papermc.io/)
+[![Paper](https://img.shields.io/badge/Paper-26.4-blue)](https://papermc.io/)
 [![Java](https://img.shields.io/badge/Java-25-orange)](https://adoptium.net/)
 [![Build](https://img.shields.io/badge/build-Maven-C71A36)](https://maven.apache.org/)
 
