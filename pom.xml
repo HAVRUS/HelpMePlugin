@@ -6,12 +6,12 @@
 
     <groupId>com.example.helpme</groupId>
     <artifactId>HelpMe</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
 
     <properties>
-        <maven.compiler.source>21</maven.compiler.source>
-        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <!--
@@ -19,7 +19,7 @@
           "26.1.2-74" isn't a standard Paper API artifact version, so this
           points at a recent Paper API as a starting point — see README.
         -->
-        <paper.api.version>1.21.4-R0.1-SNAPSHOT</paper.api.version>
+        <paper.api.version>26.4.build.70-alpha</paper.api.version>
     </properties>
 
     <repositories>
